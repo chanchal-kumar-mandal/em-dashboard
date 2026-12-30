@@ -6,6 +6,10 @@ Built as a fast, zero-database frontend using **mock data** so it runs locally i
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/3374767c-61fa-4775-b8f2-493184254ca8
+
 ## Features & Pages
 
 The dashboard is organized into **6 modular pages** accessible via the sidebar, with global **Team** and **Repository** filters:
